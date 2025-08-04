@@ -1,0 +1,31 @@
+<core:FragmentDefinition xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:u="sap.ui.unified">
+
+    <Dialog id="UploadSheetDialog"
+            title="Upload Excel File"
+            draggable="true"
+            resizable="true">
+
+        <u:FileUploader id="fileUploader"
+                        name="uploadFile"
+                        width="100%"
+                        fileType="xlsx,xls,csv"
+                        placeholder="Choose a file..."
+                        change=".onUploadSheetChange" />
+
+        <beginButton>
+            <Button id="ConfirmUpload"
+                    text="Upload"
+                    type="Emphasized"
+                    press=".onConfirmUpload" />
+        </beginButton>
+
+        <endButton>
+            <Button id="ConfirmCancel"
+                    text="Cancel"
+                    type="Reject"
+                    press=".onCancelUpload" />
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>
